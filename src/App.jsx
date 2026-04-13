@@ -9,8 +9,6 @@ import Contact from './pages/Contact';
 import FAQ from './pages/FAQ';
 import ShippingPolicy from './pages/ShippingPolicy';
 import ReturnPolicy from './pages/ReturnPolicy';
-import ShippingPolicy from './pages/ShippingPolicy';
-import ReturnPolicy from './pages/ReturnPolicy';
 
 export default function App() {
   return (
@@ -25,7 +23,6 @@ export default function App() {
         <Route path="/shipping-policy" element={<ShippingPolicy />} />
         <Route path="/return-policy" element={<ReturnPolicy />} />
         <Route path="*" element={<PageNotFound />} />
-      </Route>
       </Route>
     </Routes>
   );
