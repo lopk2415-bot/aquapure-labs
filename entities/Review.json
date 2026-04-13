@@ -1,0 +1,29 @@
+{
+  "name": "Review",
+  "type": "object",
+  "properties": {
+    "product_id": {
+      "type": "string",
+      "title": "Product ID"
+    },
+    "author": {
+      "type": "string",
+      "title": "Author Name"
+    },
+    "rating": {
+      "type": "number",
+      "title": "Rating",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "content": {
+      "type": "string",
+      "title": "Review Content"
+    },
+    "verified": {
+      "type": "boolean",
+      "title": "Verified Purchase"
+    }
+  },
+  "required": ["product_id", "rating", "author"]
+}

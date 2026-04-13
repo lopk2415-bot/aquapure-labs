@@ -1,0 +1,44 @@
+{
+  "name": "Order",
+  "type": "object",
+  "properties": {
+    "items": {
+      "type": "array",
+      "title": "Order Items",
+      "items": {
+        "type": "object",
+        "properties": {
+          "product_id": { "type": "string" },
+          "product_name": { "type": "string" },
+          "quantity": { "type": "number" },
+          "price": { "type": "number" }
+        }
+      }
+    },
+    "total": {
+      "type": "number",
+      "title": "Order Total"
+    },
+    "status": {
+      "type": "string",
+      "title": "Order Status",
+      "enum": ["pending", "processing", "shipped", "delivered", "cancelled"]
+    },
+    "shipping_address": {
+      "type": "object",
+      "title": "Shipping Address",
+      "properties": {
+        "name": { "type": "string" },
+        "address": { "type": "string" },
+        "city": { "type": "string" },
+        "state": { "type": "string" },
+        "zip": { "type": "string" }
+      }
+    },
+    "customer_email": {
+      "type": "string",
+      "title": "Customer Email"
+    }
+  },
+  "required": ["items", "total", "status"]
+}

@@ -1,0 +1,97 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Product Name"
+    },
+    "slug": {
+      "type": "string",
+      "title": "URL Slug"
+    },
+    "short_description": {
+      "type": "string",
+      "title": "Short Description"
+    },
+    "description": {
+      "type": "string",
+      "title": "Full Description"
+    },
+    "price": {
+      "type": "number",
+      "title": "Price (USD)"
+    },
+    "compare_at_price": {
+      "type": "number",
+      "title": "Compare At Price"
+    },
+    "category": {
+      "type": "string",
+      "title": "Category",
+      "enum": ["chlorine_tablets", "pool_shock", "test_strips", "accessories", "algaecide"]
+    },
+    "weight": {
+      "type": "string",
+      "title": "Weight"
+    },
+    "images": {
+      "type": "array",
+      "title": "Product Images",
+      "items": {
+        "type": "string"
+      }
+    },
+    "features": {
+      "type": "array",
+      "title": "Key Features",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": { "type": "string" },
+          "description": { "type": "string" }
+        }
+      }
+    },
+    "specs": {
+      "type": "object",
+      "title": "Specifications",
+      "properties": {
+        "stabilizer": { "type": "string" },
+        "size": { "type": "string" },
+        "weight": { "type": "string" },
+        "ph": { "type": "string" },
+        "ingredients": { "type": "string" },
+        "compatibility": { "type": "string" }
+      }
+    },
+    "usage_guide": {
+      "type": "array",
+      "title": "Usage Guide",
+      "items": {
+        "type": "object",
+        "properties": {
+          "gallons": { "type": "string" },
+          "tablets": { "type": "string" }
+        }
+      }
+    },
+    "rating": {
+      "type": "number",
+      "title": "Average Rating"
+    },
+    "review_count": {
+      "type": "number",
+      "title": "Number of Reviews"
+    },
+    "in_stock": {
+      "type": "boolean",
+      "title": "In Stock"
+    },
+    "featured": {
+      "type": "boolean",
+      "title": "Featured Product"
+    }
+  },
+  "required": ["name", "price", "category"]
+}
